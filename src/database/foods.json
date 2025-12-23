@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "foodname": "Cola",
+    "food_photo": "cola.jpeg"
+  },
+  {
+    "id": 2,
+    "foodname": "fanta",
+    "food_photo": "fanta.jpeg"
+  },
+  {
+    "id": 3,
+    "foodname": "Combo",
+    "food_photo": "combo.jpeg"
+  },
+  {
+    "id": 4,
+    "foodname": "spinner",
+    "food_photo": "spinner.jpeg"
+  }
+]
